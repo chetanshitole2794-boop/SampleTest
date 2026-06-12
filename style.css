@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+.player-score,
+.computer-score {
+    text-align: center;
+    flex: 1;
+}
+
+.player-score h2,
+.computer-score h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.player-score p,
+.computer-score p {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.game-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    letter-spacing: 3px;
+}
+
+#pongCanvas {
+    background: #000;
+    border: 3px solid #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    max-width: 100%;
+    height: auto;
+}
+
+.controls {
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
+
+.controls p {
+    margin-bottom: 15px;
+}
+
+.controls strong {
+    color: #ffeb3b;
+    font-weight: bold;
+}
+
+.btn-start,
+.btn-reset {
+    margin: 0 10px;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-start:hover,
+.btn-reset:hover {
+    background: white;
+    color: #667eea;
+    transform: scale(1.05);
+}
+
+.btn-start:active,
+.btn-reset:active {
+    transform: scale(0.95);
+}
+
+@media (max-width: 600px) {
+    #pongCanvas {
+        width: 100%;
+        height: auto;
+    }
+
+    .game-title {
+        font-size: 24px;
+    }
+
+    .player-score p,
+    .computer-score p {
+        font-size: 32px;
+    }
+}
